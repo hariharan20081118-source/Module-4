@@ -30,9 +30,11 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Add Code here
+<img width="807" height="146" alt="736584460-04586e83-e513-4a08-84aa-1ee91af663e4" src="https://github.com/user-attachments/assets/b1c98c79-d7a1-42e4-9834-e2794ba0ffea" />
+
 
 ## Sample Output
+<img width="862" height="123" alt="736584612-5248e42d-03fc-4a7d-84a5-136f049a5297" src="https://github.com/user-attachments/assets/9ca03f07-0395-404f-a03a-972629fcb7ea" />
 
 ## Result
-
+Thus, the Python program to sort a dictionary by keys and by values was written and executed successfully, and the output was verified.
